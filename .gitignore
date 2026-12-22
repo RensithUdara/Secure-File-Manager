@@ -7,7 +7,4 @@ dist-*/
 *.sqlite
 *.sqlite-journal
 storage/
-.env
-.env.*
-.env.local
-.env.production
+config.bat
